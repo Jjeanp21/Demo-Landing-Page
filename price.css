@@ -1,0 +1,155 @@
+html {
+    font-family: 'Open sans', sans-serif;
+}
+
+body {
+    background-color: #84d5f8;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #868BBA;
+    display: flex;
+    /* position: fixed; */
+    width:100%;
+    top: 0;
+    z-index: 100;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.navbar ul { 
+    font-size: large;
+    font-weight: 600;
+    /* padding: 10px 0px 10px 5px; */
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+}
+
+.navbar li {
+    float: left;
+}
+
+ul li {
+    list-style: none;
+}
+
+.navbar a:hover {
+    background-color: #c0c4ec;
+}
+
+.ptable {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+.panel {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px 20px;
+    width: 100%;
+    max-width: 960px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.pricing-plan {
+    border-bottom: 1px #e1f1ff solid;
+}
+
+.pricing-plan:last-child {
+    border-bottom: none;
+}
+
+.pricing-img {
+    margin-bottom: 25px;
+    max-width: 100%;
+}
+
+
+.pricing-header {
+    color: #888;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.pricing-features {
+    margin: 50px 0 25px;
+    color: #016ff9;
+}
+
+.pricing-features-item {
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 12px;
+    line-height: 2.5;
+    padding: 15px 0;
+    border-top: 1px solid #e1e1ff
+}
+
+.pricing-features-item:last-child {
+    border-bottom: 1px solid #e1e1ff
+}
+
+.pricing-price {
+    color: #016ff9;
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.pricing-button {
+    border: 1px solid #9dd1ff;
+    border-radius: 10px;
+    color: #348efe;
+    display: inline-block;
+    padding: 15px 35px;
+    text-decoration: none;
+    margin: 25px 0;
+    transition: background-color 200ms ease-in-out;
+}
+
+.pricing-button:hover,
+.pricing-button:focus {
+    background-color: #e1f1ff;
+}
+
+/* .pricing-button.is-featured {
+    background-color: #48aaff;
+    color: white;
+} */
+
+.pricing-button.is-featured:hover,
+.pricing-button.is-featured:focus {
+    background-color: #269aff;
+    color: white;
+}
+
+@media(min-width: 800px) {
+    .panel {
+        flex-direction: row;
+    }
+
+    .pricing-plan {
+        border-bottom: none;
+        border-right: 1px solid #e1f1ff;
+        padding: 25px 50px;
+    }
+
+    .pricing-plan:last-child {
+        border-right: none;
+    }
+}
