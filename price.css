@@ -33,6 +33,13 @@ body {
     padding: 15px;
 }
 
+.logo{
+    color: white;
+    /* display: block;  */
+    text-align: center;
+    padding: 15px;
+}
+
 .navbar li {
     float: left;
 }
@@ -138,6 +145,47 @@ ul li {
     color: white;
 }
 
+.section{
+    background-color: white;
+}
+
+.section h2{
+    text-align: center;
+}
+
+.mid-section{
+    display: grid;
+    /* justify-content: space-around; */
+    align-items: center;
+    margin: 10px 0px 10px 0px;
+    text-align: center;
+    /* padding: 10px 0px 10px 0px; */
+    grid-template-columns: 2fr 2fr;
+    
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    background-color: #868BBA;
+    width:100%;
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.footer a{
+    text-decoration: none;
+}
+
+.footer-content{
+    width: 25%;
+    padding: 10px;
+}
+
 @media(min-width: 800px) {
     .panel {
         flex-direction: row;
@@ -151,5 +199,9 @@ ul li {
 
     .pricing-plan:last-child {
         border-right: none;
+    }
+
+    .footer{
+        flex-direction: row;
     }
 }
